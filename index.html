@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Website</title>
 </head>
+
 <body>
     <h1>Welcome to Our Website</h1>
 
@@ -15,14 +17,30 @@
     </nav>
 
     <section class="hero">
-        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72"
-             alt="Modern office workspace">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72" alt="Modern office workspace">
         <h2>Welcome to Our Website</h2>
         <p>Discover our services and learn how we can help you.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
     </section>
 
     <footer>
         <p>&copy; 2026 My Website</p>
     </footer>
 </body>
+
 </html>
